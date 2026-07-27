@@ -7,7 +7,7 @@ cask "ima" do
   desc "Menu bar app that keeps today's schedule always in sight"
   homepage "https://github.com/nnnnnnnnnke/Ima"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Ima.app"
 
