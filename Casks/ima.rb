@@ -17,6 +17,14 @@ cask "ima" do
   ]
 
   caveats <<~EOS
+    Ima is not notarized (ad-hoc signed), so macOS quarantines it on
+    install and blocks the first launch. Clear the flag with:
+
+      xattr -d com.apple.quarantine /Applications/Ima.app
+
+    (Alternatively: try to launch it once, then approve it in
+    System Settings > Privacy & Security > "Open Anyway".)
+
     Ima reads calendars through macOS (EventKit). Add your account in
     System Settings > Internet Accounts (for Google, enable "Calendars"),
     then grant Ima calendar access on first launch.
