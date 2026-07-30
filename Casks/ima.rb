@@ -1,6 +1,6 @@
 cask "ima" do
-  version "1.0.0"
-  sha256 "30f1112a58ff787a6d6acbee7f643bb6aa2c4a2dfcbfafe07faece478728cf33"
+  version "1.1.0"
+  sha256 "49afc8af46418359bcb08e5f402b3f7d659b0560e67fdaf3d8c5be8402c59516"
 
   url "https://github.com/nnnnnnnnnke/Ima/releases/download/v#{version}/Ima-#{version}.zip"
   name "Ima"
